@@ -7,7 +7,7 @@ import java.util.Scanner;
 public class Main {
     static void main() {
         Scanner scanner = new Scanner(System.in);
-        String host = "";
+        String host;
 
         System.out.println("-------Escaner de Puertos-------");
 

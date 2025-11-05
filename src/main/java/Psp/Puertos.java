@@ -25,13 +25,13 @@ public class Puertos {
         }
     }
     protected static String getServiceName(int port) {
-        switch (port) {
-            case 21: return "FTP";
-            case 22: return "SSH";
-            case 80: return "HTTP";
-            case 443: return "HTTPS";
-            default: return "N/A";
-        }
+        return switch (port) {
+            case 21 -> "FTP";
+            case 22 -> "SSH";
+            case 80 -> "HTTP";
+            case 443 -> "HTTPS";
+            default -> "N/A";
+        };
     }
 }
 
